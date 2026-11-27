@@ -54,7 +54,7 @@ describe('GameSavingLoader', () => {
 
     await expect(GameSavingLoader.load()).rejects.toThrow('файл не найден');
 
-    expect(json).not.toHaveBeenCalled(); // цепочка прервалась
+    expect(json).not.toHaveBeenCalled();
   });
 
   test('ошибка парсинга JSON доходит до вызывающего кода', async () => {
